@@ -1,0 +1,156 @@
+- main [ref=e3]:
+  - complementary "Eco-Cipher demo navigation" [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: EC
+      - generic [ref=e7]:
+        - strong [ref=e8]: Eco-Cipher
+        - generic [ref=e9]: industrial proof simulator
+    - generic [ref=e10]:
+      - generic [ref=e11]: Demo mode
+      - strong [ref=e12]: Guided cinematic flow
+      - generic [ref=e13]: Sample A · Clear Water
+    - navigation [ref=e14]:
+      - generic [ref=e15]:
+        - generic [ref=e16]: Platform
+        - button "⌂ Overview" [ref=e17] [cursor=pointer]:
+          - generic [ref=e18]: ⌂
+          - generic [ref=e19]: Overview
+        - button "◈ Edge-AI Verify Live" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: ◈
+          - generic [ref=e22]: Edge-AI Verify
+          - generic [ref=e23]: Live
+        - button "⬡ Hardware Simulation 3D" [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: ⬡
+          - generic [ref=e26]: Hardware Simulation
+          - generic [ref=e27]: 3D
+        - button "◇ AI Matchmaker 6" [ref=e28] [cursor=pointer]:
+          - generic [ref=e29]: ◇
+          - generic [ref=e30]: AI Matchmaker
+          - generic [ref=e31]: "6"
+      - generic [ref=e32]:
+        - generic [ref=e33]: Cipher-Grid
+        - button "✦ ZK Proof Ledger" [ref=e34] [cursor=pointer]:
+          - generic [ref=e35]: ✦
+          - generic [ref=e36]: ZK Proof Ledger
+        - button "⇄ Smart Contract" [ref=e37] [cursor=pointer]:
+          - generic [ref=e38]: ⇄
+          - generic [ref=e39]: Smart Contract
+      - generic [ref=e40]:
+        - generic [ref=e41]: Compliance
+        - button "▥ CBAM Reports" [ref=e42] [cursor=pointer]:
+          - generic [ref=e43]: ▥
+          - generic [ref=e44]: CBAM Reports
+    - generic [ref=e45]:
+      - generic [ref=e46]: Factory Node
+      - strong [ref=e47]: "#021 Karawang"
+      - generic [ref=e48]: Collecting
+  - generic [ref=e49]:
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - paragraph [ref=e52]: "Eco-Cipher Node: EC-EDGE-001"
+        - heading "Physical proof of industrial exchange." [level=1] [ref=e53]:
+          - text: Physical proof
+          - text: of industrial exchange.
+      - generic [ref=e55]:
+        - generic [ref=e56]: VERIFIED
+        - generic [ref=e57]: 05:47:01 UTC
+    - generic [ref=e58]:
+      - region "Eco-Cipher Edge Verifier simulation" [ref=e59]:
+        - generic [ref=e65]:
+          - generic [ref=e70]: ECO-CIPHER EDGE VERIFIER
+          - generic [ref=e71]:
+            - generic [ref=e72]: Guided mode · Sense
+            - strong [ref=e73]: Sampling chamber active
+            - generic [ref=e74]: Flow 2.43 L/min, gas 307, power 319 W.
+          - generic "Live sensor activity" [ref=e75]:
+            - generic [ref=e77]: pH
+            - generic [ref=e81]: Turb
+            - generic [ref=e85]: Gas
+            - generic [ref=e89]: Pwr
+          - generic [ref=e96]:
+            - generic [ref=e97]: PWR
+            - generic [ref=e98]: PH
+            - generic [ref=e99]: TURB
+            - generic [ref=e100]: FLOW
+            - generic [ref=e101]: TEMP
+            - generic [ref=e102]: GAS
+            - generic [ref=e103]: ENERGY
+          - generic [ref=e104]: "ID: EC-EDGE-001"
+        - generic [ref=e105]:
+          - generic [ref=e106]: Sample A · Clear Water
+          - strong [ref=e107]: Clear water
+          - generic [ref=e108]: Baseline discharge stays within pH, flow, and gas thresholds for a clean proof cycle.
+      - generic [ref=e109]:
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - generic [ref=e112]:
+              - text: Mission control
+              - strong [ref=e113]: Auto-sequencing proof story
+            - button "Replay" [ref=e114] [cursor=pointer]
+          - tablist "simulation mode" [ref=e115]:
+            - button "Guided" [ref=e116] [cursor=pointer]
+            - button "Manual" [ref=e117] [cursor=pointer]
+          - generic [ref=e118]:
+            - button "01 Sense" [disabled] [ref=e119]:
+              - generic [ref=e120]: "01"
+              - strong [ref=e121]: Sense
+            - button "02 Validate" [disabled] [ref=e122]:
+              - generic [ref=e123]: "02"
+              - strong [ref=e124]: Validate
+            - button "03 Hash" [disabled] [ref=e125]:
+              - generic [ref=e126]: "03"
+              - strong [ref=e127]: Hash
+            - button "04 Upload" [disabled] [ref=e128]:
+              - generic [ref=e129]: "04"
+              - strong [ref=e130]: Upload
+            - button "05 Match" [disabled] [ref=e131]:
+              - generic [ref=e132]: "05"
+              - strong [ref=e133]: Match
+            - button "06 Report" [disabled] [ref=e134]:
+              - generic [ref=e135]: "06"
+              - strong [ref=e136]: Report
+        - generic [ref=e137]:
+          - generic [ref=e138]:
+            - heading "Injection Scenarios" [level=2] [ref=e139]
+            - generic [ref=e140]: select sample
+          - generic [ref=e141]:
+            - button "Sample A Clear Water Clear water Proof commits cleanly and the receiver shortlist remains open." [ref=e142] [cursor=pointer]:
+              - generic [ref=e143]: Sample A
+              - strong [ref=e144]: Clear Water
+              - generic [ref=e145]: Clear water
+              - emphasis [ref=e146]: Proof commits cleanly and the receiver shortlist remains open.
+            - button "Sample B Organic Turbidity Water + tea/coffee Platform keeps the match live with lower confidence and flagged handling notes." [ref=e147] [cursor=pointer]:
+              - generic [ref=e148]: Sample B
+              - strong [ref=e149]: Organic Turbidity
+              - generic [ref=e150]: Water + tea/coffee
+              - emphasis [ref=e151]: Platform keeps the match live with lower confidence and flagged handling notes.
+            - button "Sample C Chemical Anomaly Water + vinegar/soap Hash is preserved, but downstream proof acceptance routes to manual review." [ref=e152] [cursor=pointer]:
+              - generic [ref=e153]: Sample C
+              - strong [ref=e154]: Chemical Anomaly
+              - generic [ref=e155]: Water + vinegar/soap
+              - emphasis [ref=e156]: Hash is preserved, but downstream proof acceptance routes to manual review.
+            - button "Sample D Emission Risk Turbid stream + gas spike Proof advances with caution and the AI match prioritizes emission-sensitive receivers." [ref=e157] [cursor=pointer]:
+              - generic [ref=e158]: Sample D
+              - strong [ref=e159]: Emission Risk
+              - generic [ref=e160]: Turbid stream + gas spike
+              - emphasis [ref=e161]: Proof advances with caution and the AI match prioritizes emission-sensitive receivers.
+            - button "Sample E Energy Context High-energy process stream Carbon context improves and energy-aware receivers are ranked higher." [ref=e162] [cursor=pointer]:
+              - generic [ref=e163]: Sample E
+              - strong [ref=e164]: Energy Context
+              - generic [ref=e165]: High-energy process stream
+              - emphasis [ref=e166]: Carbon context improves and energy-aware receivers are ranked higher.
+        - generic [ref=e167]:
+          - generic [ref=e168]: Current stage
+          - strong [ref=e169]: Sense
+          - paragraph [ref=e170]: Sample chamber reads pH, turbidity, flow, gas, and energy.
+          - paragraph [ref=e171]: Proof commits cleanly and the receiver shortlist remains open.
+          - generic [ref=e172]:
+            - generic [ref=e173]:
+              - generic [ref=e174]: Proof
+              - text: Collecting
+            - generic [ref=e175]:
+              - generic [ref=e176]: AI class
+              - text: neutral_wastewater_stream
+    - generic [ref=e178]:
+      - strong [ref=e179]: Loading hardware simulation…
+      - paragraph [ref=e180]: Preparing the real CAD mesh and scene overlays.
